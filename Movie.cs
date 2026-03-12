@@ -14,4 +14,14 @@ class Movie
         this.duration = duration;
         this.director = director;
     }
+
+    public string getTitle()
+    {
+        return title;
+    }
+
+    public int getDuration()
+    {
+        return duration;
+    }
 }

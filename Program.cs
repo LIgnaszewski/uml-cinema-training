@@ -8,6 +8,11 @@ class Program
         d1.Display();
 
         Movie m1 = new Movie("PEDRAK", 155, d1);
-        m1.Display();
+        Movie m2 = new Movie("SEVRETTE", 200, d1);
+
+        Playlist p1 = new Playlist("DAST");
+        p1.addMovie(m1);
+        p1.addMovie(m2);
+        p1.displayMovies();
     }
 }
