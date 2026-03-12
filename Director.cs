@@ -4,6 +4,8 @@ class Director
     private string lastName;
     private string country;
 
+    public string firstname {get {return firstName;}}
+
     public void Display()
     {
         Console.WriteLine($"Prénom : {firstName}, Nom : {lastName}, Pays : {country}");
