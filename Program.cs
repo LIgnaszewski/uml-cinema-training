@@ -7,8 +7,10 @@ class Program
         Director d1 = new Director("Pedrak", "sevrette", "FRANCE");
         d1.Display();
 
-        Movie m1 = new Movie("PEDRAK", 155, d1);
-        Movie m2 = new Movie("SEVRETTE", 200, d1);
+        Studio s1 = new Studio("bzqd", "AMIENS");
+
+        Movie m1 = new Movie("PEDRAK", 155, d1, s1);
+        Movie m2 = new Movie("SEVRETTE", 200, d1, s1);
 
         Playlist p1 = new Playlist("DAST");
         p1.addMovie(m1);

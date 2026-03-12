@@ -19,7 +19,7 @@ class Playlist
     {
         foreach(Movie mov in movies)
         {
-            Console.WriteLine($"- {mov.getTitle()} ({mov.getDuration()} min)");
+            Console.WriteLine($"- {mov.getTitle()} ({mov.getDuration()} min), studio : {mov.getStudio().getName()}");
         }
     }
 
