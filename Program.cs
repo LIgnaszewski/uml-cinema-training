@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Movie m1 = new Movie("PEDRAK", 155);
+        m1.Display();
     }
 }
